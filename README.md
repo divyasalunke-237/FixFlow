@@ -159,3 +159,39 @@ The following workflows were tested:
 ## Repository
 
 GitHub: https://github.com/divyasalunke-237/FixFlow
+
+## AI-Assisted Development Using Code0
+
+I used the Code0 VS Code extension during FixFlow development to understand the codebase, review APIs, identify possible issues, and improve code quality.
+
+### Activities Performed
+
+1. **Repository Structure Analysis**
+   - Asked Code0 to explain the project folder structure and identify important frontend and backend files.
+   - Helped me understand how the project is organized.
+
+2. **Backend API Review**
+   - Asked Code0 to review GET, POST, PUT, and DELETE issue APIs.
+   - Helped me understand routes, controllers, models, and validation.
+
+3. **Backend Error Handling Review**
+   - Asked Code0 to identify possible backend bugs and error-handling problems.
+   - Reviewed suggestions related to input validation, MongoDB IDs, and API errors.
+
+4. **Frontend and Backend Integration Review**
+   - Asked Code0 to check API URLs, frontend requests, loading states, error handling, and database fields.
+   - Helped identify possible integration improvements.
+
+5. **Overall Project Quality Review**
+   - Asked Code0 to review code organization, React components, backend architecture, database design, security, testing, and documentation.
+   - Received suggestions for future improvements.
+
+### Independent Verification
+
+- Tested issue creation, viewing, updating, and deletion.
+- Checked required-field validation.
+- Verified frontend and backend integration.
+- Checked MongoDB data persistence.
+- Reviewed Code0 suggestions before considering improvements.
+
+**Note:** These five Code0 activities were read-only reviews. Code0 did not modify project files during these activities.

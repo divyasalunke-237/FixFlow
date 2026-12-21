@@ -195,3 +195,17 @@ I used the Code0 VS Code extension during FixFlow development to understand the 
 - Reviewed Code0 suggestions before considering improvements.
 
 **Note:** These five Code0 activities were read-only reviews. Code0 did not modify project files during these activities.
+
+## Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### All Issues
+![All Issues](all-issues.png)
+
+### Reports
+![Reports](reports.png)
+
+### My Issues
+![My Issues](my-issues.png)
